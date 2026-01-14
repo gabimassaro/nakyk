@@ -1,6 +1,6 @@
-import { projectId, publicAnonKey } from '/utils/supabase/info';
+import { supabaseUrl, publicAnonKey } from '@/utils/supabase/info';
 
-const API_BASE = `https://${projectId}.supabase.co/functions/v1/make-server-7f99da97`;
+const API_BASE = import.meta.env.VITE_SUPABASE_FUNCTIONS_BASE || `${supabaseUrl}/functions/v1/make-server-7f99da97`;
 
 // Helper genérico para fazer requisições
 async function fetchAPI(endpoint: string, options: RequestInit = {}) {

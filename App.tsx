@@ -11,8 +11,8 @@ import { Produtos } from '@/app/components/Produtos';
 import { Grades } from '@/app/components/Grades';
 import { Margens } from '@/app/components/Margens';
 import { DRE } from '@/app/components/DRE';
-import { projectId, publicAnonKey } from '/utils/supabase/info';
-import * as api from '/src/utils/api';
+import { projectId, publicAnonKey } from '@/utils/supabase/info';
+import * as api from '@/utils/api';
 
 export interface Lancamento {
   id: string;
